@@ -1,0 +1,1 @@
+{"description":"Runnable starter template for Pluck's MCP server and x402 pay-per-call ecommerce / TikTok Shop APIs. No dependencies, no API key needed for the demo path.","engines":{"node":">=18"},"license":"MIT","name":"pluck-agent-starter","scripts":{"start":"node agent.mjs"},"type":"module","version":"1.0.0"}
